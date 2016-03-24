@@ -4,3 +4,6 @@ Elements types that are indexed by a key field of type `K` must implicitly or ex
 
 ![Keyed and owned elements interfaces](http://s16.postimg.org/nisxveyat/Keyed_Elements.png)
 
+The collection interfaces offered are shown on the next UML diagram. All interfaces have concrete implementations with corresponding name. In the interface and class names, the 'Bag' is a simple collection with `Count` discoverable in O(1), 'Children' is an owner-aware collection having elements which are also owner-aware, 'Sequence' or 'Ordered' is an ordered collection, 'Map' or 'Keyed' is a indexing collection aware of element keys.
+
+![Interface hierarchy of content models](http://s22.postimg.org/lguiqafnl/Generic_Content_Model.png)
